@@ -1,0 +1,25 @@
+# Trọng số mô hình tải từ nguồn ngoài
+pretrained/
+*.pt
+*.pth
+
+# Dataset
+VOCdevkit/
+MSCOCO/
+
+# DINOv2 clone tạm thời lúc runtime
+dinov2_local/
+/tmp/dinov2_local/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Kết quả huấn luyện và inference
+work_dir_voc/
+work_dir_coco/
+results/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
